@@ -1,0 +1,38 @@
+body {
+  background-color: #f5f7fb;
+}
+
+/* Navbar */
+.navbar-title {
+  font-weight: 700;
+  font-size: 1.3rem;
+}
+
+.navbar-subtitle {
+  font-size: 0.9rem;
+  color: #6c757d;
+}
+
+/* KPI cards */
+.kpi-card {
+  border-radius: 0.8rem;
+}
+
+.kpi-label {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  color: #6c757d;
+  letter-spacing: 0.08em;
+}
+
+.kpi-value {
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-top: 0.25rem;
+}
+
+.kpi-helper {
+  font-size: 0.8rem;
+  color: #6c757d;
+  margin-top: 0.25rem;
+}
