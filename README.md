@@ -6,6 +6,7 @@ Modern dashboard for exploring FDA drug adverse event reports using the
 This project is a Plotly Dash web app that lets you interactively explore adverse
 event reports by time, year, drug name, and reported reactions.
 
+> **Live demo:** [https://dashboard-openfda.fly.dev/](https://dashboard-openfda.fly.dev/)  
 > **Repo root:** `DashBoard-openFDA/`  
 > **Main app:** `app.py`  
 > **Logo:** `image/logo.png`  
